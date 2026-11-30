@@ -19,8 +19,8 @@ notice(); ?>
 </div>
 <div class="panel">
     <h2>Quick links</h2>
-    <div class="quick-links"><a href="students.php">Manage students →</a><a href="subjects.php">Manage subjects →</a><a
+    <div class="quick-links"><a href="students.php">Manage students →</a><a href="enroll.php">Enroll students →</a><a href="subjects.php">Manage subjects →</a><a
             href="grades.php">Encode grades →</a><a href="year-levels.php">Year levels →</a><a
-            href="strands.php">Strands →</a><a href="manage-admin.php">Administrators →</a></div>
+            href="strands.php">Strands →</a><a href="manage-admin.php">Administrators →</a><a href="change-password.php">My password →</a></div>
 </div>
 <?php page_footer(); ?>

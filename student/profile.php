@@ -16,6 +16,6 @@ page_header('My Profile'); ?>
     </div>
 </div>
 <div class="panel details">
-    <?php foreach (['email' => 'Email', 'contact_number' => 'Contact Number', 'gender' => 'Gender', 'birthdate' => 'Birthdate', 'address' => 'Address', 'year_level_name' => 'Year Level', 'strand_code' => 'Strand', 'enrollment_status' => 'Status'] as $k => $label): ?>
+    <?php foreach (['email' => 'Email', 'contact_number' => 'Contact Number', 'gender' => 'Gender', 'birthdate' => 'Birthdate', 'address' => 'Address', 'year_level_name' => 'Year Level', 'semester' => 'Semester', 'strand_code' => 'Strand', 'enrollment_status' => 'Status'] as $k => $label): ?>
         <p><b><?= e($label) ?>:</b> <?= e($s[$k] ?? '—') ?></p><?php endforeach; ?>
 </div><?php page_footer(); ?>

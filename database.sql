@@ -34,6 +34,7 @@ CREATE TABLE students (
   contact_number VARCHAR(40) NULL,
   address TEXT NULL,
   year_level_id INT NOT NULL,
+  semester ENUM('1st Semester','2nd Semester') NOT NULL DEFAULT '1st Semester',
   strand_id INT NOT NULL,
   enrollment_status ENUM('Enrolled','Pending','Graduated','Dropped') NOT NULL DEFAULT 'Pending',
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,

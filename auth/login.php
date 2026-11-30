@@ -34,5 +34,5 @@ page_header('Login'); ?>
   <form method="post"><label>Username or Student Number<input name="username" required
         autofocus></label><label>Password<input type="password" name="password" required></label><button
       class="btn full">Login</button></form>
-  <p class="muted center">Need an account? Please contact your school administrator.</p>
+  <p class="muted center">New student? <a href="signup.php">Create an account</a></p>
 </div><?php page_footer(); ?>

@@ -426,3 +426,30 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.term-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.term-head h2 {
+  margin: 0;
+}
+.pill.current {
+  background: #e9f8f0;
+  color: #167447;
+}
+.pill.empty {
+  background: #f1f3f7;
+  color: #8994a7;
+}
+.hint {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 0 0;
+}
+.center-cell {
+  text-align: center;
+}
