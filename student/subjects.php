@@ -1,5 +1,4 @@
 <?php
-/** Lists subjects assigned to the signed-in student. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('student');
 $q = $pdo->prepare("SELECT sub.*,en.school_year FROM student_subjects en JOIN subjects sub ON sub.subject_id=en.subject_id WHERE en.student_id=? ORDER BY en.school_year DESC,sub.subject_name");

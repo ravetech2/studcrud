@@ -1,5 +1,4 @@
 <?php
-/** Allows administrators to create, update, view, and delete student records. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('admin');
 if (isset($_GET['delete'])) {
@@ -17,11 +16,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $id = (int) ($_POST['student_id'] ?? 0);
   try {
     if ($id) {
-      // Reset the student's password to the Student Number whenever an admin edits the record.
       $q = $pdo->prepare('UPDATE students SET student_number=?,firstname=?,middlename=?,lastname=?,gender=?,birthdate=?,email=?,contact_number=?,address=?,year_level_id=?,strand_id=?,enrollment_status=?,password=? WHERE student_id=?');
       $q->execute([$_POST['student_number'], $_POST['firstname'], $_POST['middlename'] ?: null, $_POST['lastname'], $_POST['gender'] ?: null, $_POST['birthdate'] ?: null, $_POST['email'] ?: null, $_POST['contact_number'] ?: null, $_POST['address'] ?: null, (int) $_POST['year_level_id'], (int) $_POST['strand_id'], $_POST['enrollment_status'], password_hash($_POST['student_number'], PASSWORD_DEFAULT), $id]);
     } else {
-      // New student accounts use the Student Number as their initial password.
       $q = $pdo->prepare('INSERT INTO students(student_number,firstname,middlename,lastname,gender,birthdate,email,contact_number,address,year_level_id,strand_id,enrollment_status,password) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)');
       $q->execute([$_POST['student_number'], $_POST['firstname'], $_POST['middlename'] ?: null, $_POST['lastname'], $_POST['gender'] ?: null, $_POST['birthdate'] ?: null, $_POST['email'] ?: null, $_POST['contact_number'] ?: null, $_POST['address'] ?: null, (int) $_POST['year_level_id'], (int) $_POST['strand_id'], $_POST['enrollment_status'], password_hash($_POST['student_number'], PASSWORD_DEFAULT)]);
     }

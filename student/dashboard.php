@@ -1,5 +1,4 @@
 <?php
-/** Shows the signed-in student's academic overview. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('student');
 $q = $pdo->prepare('SELECT s.*,y.year_level_name,t.strand_code,t.strand_name FROM students s JOIN year_levels y ON y.year_level_id=s.year_level_id JOIN strands t ON t.strand_id=s.strand_id WHERE student_id=?');

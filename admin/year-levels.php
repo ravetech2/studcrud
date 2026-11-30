@@ -1,5 +1,4 @@
 <?php
-/** Manages available year levels such as Grade 11 and Grade 12. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('admin');
 if (isset($_GET['delete'])) {

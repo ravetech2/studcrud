@@ -1,5 +1,4 @@
 <?php
-/** Allows administrators to add and remove Senior High School subjects. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('admin');
 if (isset($_GET['delete'])) {

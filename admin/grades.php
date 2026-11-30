@@ -1,5 +1,4 @@
 <?php
-/** Creates student-subject enrollment records and records quarterly grades. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('admin');
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {

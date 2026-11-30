@@ -1,5 +1,4 @@
 <?php
-/** Allows administrators to add or remove other administrator accounts. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('admin');
 if (isset($_GET['delete']) && (int) $_GET['delete'] !== (int) $_SESSION['user_id']) {

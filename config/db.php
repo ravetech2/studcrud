@@ -1,10 +1,9 @@
 <?php
-/** Database connection settings for the Senior High School Management System. */
 declare(strict_types=1);
 $host = 'localhost';
 $dbname = 'senior_high_db';
 $username = 'root';
-$password = ''; // Set your MySQL password here.
+$password = '';
 try {
     $pdo = new PDO(
         "mysql:host={$host};dbname={$dbname};charset=utf8mb4",

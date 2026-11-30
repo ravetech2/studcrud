@@ -1,5 +1,4 @@
 <?php
-/** Manages academic and technical-vocational strands. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('admin');
 if (isset($_GET['delete'])) {

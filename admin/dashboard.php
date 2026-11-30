@@ -1,5 +1,4 @@
 <?php
-/** Displays administrator dashboard totals and management shortcuts. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('admin');
 $counts = [];

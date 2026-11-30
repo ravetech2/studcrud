@@ -1,5 +1,4 @@
 <?php
-/** Displays the signed-in student's recorded quarterly grades. */
 require_once __DIR__ . '/../includes/functions.php';
 require_role('student');
 $q = $pdo->prepare("SELECT sub.subject_code,sub.subject_name,en.school_year,en.semester,g.grading_period,g.grade,g.remarks FROM student_subjects en JOIN subjects sub ON sub.subject_id=en.subject_id LEFT JOIN grades g ON g.enrollment_id=en.enrollment_id WHERE en.student_id=? ORDER BY en.school_year DESC,sub.subject_name,g.grading_period");
