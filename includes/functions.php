@@ -48,7 +48,7 @@ function redirect_home(): void
         exit;
     }
 }
-
+//header
 function page_header(string $title): void
 {
     $role = $_SESSION['role'] ?? '';
@@ -63,7 +63,7 @@ function page_header(string $title): void
         echo '<a class="nav-logout" href="' . url_for('auth/logout.php') . '">Logout</a>';
     echo '</nav></header><main class="container">';
 }
-
+//footer
 function page_footer(): void
 {
     echo '</main><footer>Senior High School Management System</footer><script src="' . url_for('assets/js/app.js') . '"></script></body></html>';

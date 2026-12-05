@@ -32,8 +32,6 @@ $strands = $pdo->query('SELECT * FROM strands ORDER BY strand_code')->fetchAll()
 page_header('Sign Up'); ?>
 <div class="auth-card wide">
   <h1>Student sign up</h1>
-  <p class="muted">Create your account. Your enrollment status will be <b>Pending</b> until the school administrator
-    enrolls you and assigns your subjects.</p>
   <?php if ($error)
     echo '<div class="error">' . e($error) . '</div>'; ?>
   <form method="post" class="form-grid">

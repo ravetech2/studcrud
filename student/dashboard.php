@@ -32,6 +32,6 @@ page_header('Student Dashboard'); ?>
     <p><b>Strand:</b> <?= e($s['strand_name']) ?></p>
     <p><b>Current term:</b> <?= e($s['year_level_name'] . ' – ' . $s['semester']) ?></p>
     <p><b>Enrollment status:</b> <span class="pill"><?= e($s['enrollment_status']) ?></span></p>
-    <p class="muted">Your records for Grade 11 and Grade 12 (1st and 2nd Semester) stay on your account. See them under
+    <p class="muted">Your records for Grade 11 and Grade 12 (1st and 2nd Semester) See them under your enrolled 
         <a href="subjects.php">Subjects</a> and <a href="grades.php">Grades</a>.</p>
 </div><?php page_footer(); ?>

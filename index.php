@@ -7,7 +7,7 @@ page_header('Welcome');
 <section class="hero">
     <div>
         <p class="eyebrow">SENIOR HIGH SCHOOL</p>
-        <h1>Learning management made simple.</h1>
+        <h1>Senior High Management System.</h1>
         <p>Manage student records, strands, subjects, enrollment, and grades in one organized portal.</p>
         <div class="actions"><a class="btn" href="auth/login.php">Sign in</a><a class="btn btn-outline" href="auth/signup.php">Sign up</a></div>
         <p class="muted">New students can sign up; the administrator confirms your enrollment.</p>
